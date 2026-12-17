@@ -8,10 +8,9 @@ Equipment slot configurations are separate for the player and for each playable 
 The AI ​​recognizes all equipped items—including custom ones and renamed vanilla slots—and includes them in the general prompt. Be aware that a large number of equipped items can significantly increase token usage, which might be noticeable if you are using the free version of the game.
 As for balance... does it even matter? As you can probably tell, nothing is stopping you from equipping 10 or even 20 "legendary" rings and completely breaking the game's balance! It’s entirely up to you—the goal of this mod is simply to provide more creative freedom.
 
-To use this mod, you must download and install the latest version of BepInEx,
-BepInEx link: https://github.com/BepInEx/BepInEx/releases
-And the mod itself,
-Mod link: https://github.com/egor-nesteruk/Dynamic-Slots/releases
+To use this mod, you must download and install the latest version of BepInEx link: https://github.com/BepInEx/BepInEx/releases
+
+And the mod itself link: https://github.com/egor-nesteruk/Dynamic-Slots/releases
 
 Installation:
 1. Download the latest version of BepInEx; choose the .zip file that matches your operating system.
